@@ -18,13 +18,7 @@ public class CommonMethods {
             Object obj = parser.parse(new FileReader(PathOfData + fileName));
             jsonObject = (JSONObject) obj;
         } catch (
-                FileNotFoundException e) {
-            e.printStackTrace();
-        } catch (
-                IOException e) {
-            e.printStackTrace();
-        } catch (
-                ParseException e) {
+                ParseException | IOException e) {
             e.printStackTrace();
         }
         return jsonObject;
