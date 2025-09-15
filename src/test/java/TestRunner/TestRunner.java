@@ -7,8 +7,7 @@ import io.cucumber.junit.CucumberOptions;
 @RunWith(Cucumber.class)
 @CucumberOptions(
         features = "src/test/java/Feature/"
-        ,glue = "StepsDefinition"
-        ,tags = "@TC-ID-01"
+        ,glue = "FW.StepsDefinition"
 )
 public class TestRunner {
 }

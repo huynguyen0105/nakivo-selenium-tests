@@ -7,10 +7,10 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 public class LoginPage extends BasePage {
-    @FindBy(id = "ext-gen1178")
+    @FindBy(id = "//input[@id='ext-gen1178']")
     WebElement usernameInput;
 
-    @FindBy(id = "ext-gen1183")
+    @FindBy(id = "//input[@id='ext-gen1183']")
     WebElement passwordInput;
 
     @FindBy(xpath = "//div[@id='augmentedButton-1043']")
